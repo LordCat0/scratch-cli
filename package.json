@@ -22,7 +22,8 @@
   ],
   "bundleDependencies": [
     "canvas",
-    "@onirenaud/node-webgl"
+    "@onirenaud/node-webgl",
+    "@turbowarp/scaffolding"
   ],
   "publishConfig": {
     "access": "public"
