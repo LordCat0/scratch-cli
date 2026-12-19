@@ -1,6 +1,6 @@
 {
   "name": "@lordcat/scratch-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run Scratch projects in your terminal.",
   "keywords": [
     "scratch",
